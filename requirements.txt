@@ -1,0 +1,12 @@
+awscrt==0.36.1
+awsiotsdk==1.31.0
+boto3==1.44.4
+botocore==1.44.4
+jmespath==1.1.0
+PyMySQL==1.2.4
+python-dateutil==2.9.0.post0
+python-dotenv==1.2.4
+s3transfer==0.19.3
+six==1.17.0
+urllib3==2.8.0
+requests

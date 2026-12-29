@@ -1,0 +1,29 @@
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+.telegram.env
+secrets.h
+*.pem
+*.key
+*.crt
+*.p12
+
+# Certificates
+ec2-iot-certificates/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime files
+.telegram_alert_state.json
+
+# Generated data
+*.csv
+
+# IDE
+.vscode/
+.idea/

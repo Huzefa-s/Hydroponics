@@ -37,3 +37,7 @@ Open the sketch in Arduino IDE with ESP32 board support. The sketch uses WiFi, W
 The deployment used AWS IoT Core for messaging, EC2 for the Python services and Grafana, RDS for relational storage, and S3 for JSON objects. A Lambda function was also part of the AWS deployment. Its source and trigger configuration are not included in this repository. Grafana dashboards and provisioning files are not included either.
 
 This repository contains application source. AWS resources and their configuration must be provisioned separately. The example configuration contains placeholders for deployment values. Runtime data exports and local configuration are excluded from Git.
+
+## Project report
+
+Read the [Hydroponics IoT milestone report](IOT_Hydroponics.pdf) for the architecture, implementation, and recorded results. Personal details were removed for public sharing.
